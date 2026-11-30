@@ -1,7 +1,7 @@
 {
   "actor": "benholl94-cmyk",
   "connector_visibility_workaround": true,
-  "generated_at": "2026-11-29T20:51:28.547999+00:00",
+  "generated_at": "2026-11-30T08:57:26.138179+00:00",
   "marker_failures": [],
   "missing_files": [],
   "monitor_ok": true,
@@ -20,9 +20,9 @@
   },
   "ref": "refs/heads/main",
   "repository": "benholl94-cmyk/upgraded-fiesta",
-  "run_id": "46308841778",
-  "run_number": "1270",
-  "sha": "87a908698c288193a3ba1c89981464951f33d3b0",
+  "run_id": "46386112293",
+  "run_number": "1271",
+  "sha": "bf6495f00c5cd834692d414341eefc9ebca7ec58",
   "source": "scripts/write_visible_status.py",
   "status_file_visible_via_contents_api": true,
   "workflow": "visible-status"
