@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-06T23:12:10+00:00",
+  "ts": "2026-12-07T07:38:45+00:00",
   "message": "CI-Scheduler: stündlicher Status-Check",
   "repo": {
     "branch": "main",
     "unpushed": 0,
     "dirty": false,
-    "tip": "134fa3e Update visible platform status [skip ci]"
+    "tip": "ed1ef0d chore(munin): hourly status broadcast [skip ci]"
   },
   "links": {
     "telegram": false,
