@@ -2,10 +2,10 @@
   "autonomyCore": {
     "active": true,
     "pulse_count": 3,
-    "last_pulse": "2026-12-17T21:59:26.794266+00:00",
+    "last_pulse": "2026-12-18T05:11:14.276837+00:00",
     "audit_score": 100.0,
     "security_score": null,
-    "uptime_since": "2026-12-17T21:59:26.509429+00:00",
+    "uptime_since": "2026-12-18T05:11:14.050042+00:00",
     "open_alerts": 0
   }
 }
